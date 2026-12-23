@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Grades 6–7 Glencoe Math Platform</title>
+<link rel="stylesheet" href="assets/css/theme.css">
+<style>
+  header { max-width: 1040px; margin: 0 auto 18px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; }
+  .tabs { display:flex; gap:8px; max-width:1040px; margin:0 auto 16px; }
+  .tab { padding:10px 18px; border-radius:10px; border:1.5px solid #cbd5e1; background:#fff; font-weight:700; cursor:pointer; }
+  .tab.active { background:#0284c7; color:#fff; border-color:#0284c7; }
+  main { max-width:1040px; margin:0 auto; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:14px; }
+  .card { background:#fff; border:1px solid #cbd5e1; border-radius:12px; padding:16px; }
+  .card h3 { margin:0 0 6px; font-size:15px; color:#0369a1; }
+  .card p { margin:0 0 12px; font-size:13px; color:#475569; }
+  .actions { display:flex; flex-wrap:wrap; gap:8px; }
+  .btn { padding:7px 12px; border-radius:8px; border:none; background:#0284c7; color:#fff; font-size:13px; font-weight:600; cursor:pointer; text-decoration:none; display:inline-block; }
+  .btn.sec { background:#e2e8f0; color:#0f172a; }
+  .hidden { display:none; }
+  .quiz { background:#fff; border:1px solid #cbd5e1; border-radius:12px; padding:20px; }
+  .choice { display:block; width:100%; text-align:left; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px; padding:10px 14px; margin:8px 0; cursor:pointer; }
+  .choice.correct { background:#dcfce7; border-color:#16a34a; }
+  .choice.wrong { background:#fee2e2; border-color:#dc2626; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1 style="margin:0;color:#0369a1;">Grades 6–7 Glencoe Math Platform</h1>
+    <p style="margin:4px 0 0;color:#475569;">Course 1 (Grade 6) &amp; Course 2 (Grade 7)</p>
+  </div>
+  <a class="btn sec" href="teacher.html">Teacher Dashboard</a>
+</header>
+<div class="tabs" id="gradeTabs"></div>
+<main>
+  <div id="homeView" class="grid"></div>
+  <div id="quizView" class="quiz hidden">
+    <button class="btn sec" onclick="goHome()">← All Chapters</button>
+    <a id="vidLink" class="btn" href="#" target="_blank" rel="noopener">Watch Help Video</a>
+    <a id="gameLink" class="btn sec" href="#">Play Chutes &amp; Ladders</a>
+    <h2 id="chTitle" style="margin:14px 0 4px;color:#0369a1;"></h2>
+    <div id="progress" style="font-size:13px;color:#64748b;margin-bottom:12px;"></div>
+    <div id="prompt" style="font-size:17px;font-weight:600;margin-bottom:12px;"></div>
+    <div id="choices"></div>
+    <div id="feedback" style="margin-top:12px;font-size:14px;"></div>
+    <div style="margin-top:14px;">
+      <button class="btn sec" onclick="showHint()">Hint</button>
+      <button class="btn" onclick="nextQ()">Next Question →</button>
+    </div>
+  </div>
+</main>
+<script src="data/embedded-data.js"></script>
+<script src="assets/js/videos.js"></script>
+<script src="assets/js/auth-sync.js"></script>
+<script>
+const grades = window.EMBEDDED_CURRICULUM.grades;
+let activeGradeIdx = 0, curCh = null, curQs = [], qi = 0, answered = false, score = 0;
+
+function renderTabs(){
+  document.getElementById('gradeTabs').innerHTML = grades.map((g,i)=>
+    `<button class="tab ${i===activeGradeIdx?'active':''}" onclick="activeGradeIdx=${i};goHome();renderTabs();renderHome();">${g.label} · ${g.courses[0].title}</button>`
+  ).join('');
+}
+function renderHome(){
+  const g = grades[activeGradeIdx], c = g.courses[0];
+  document.getElementById('homeView').innerHTML = c.chapters.map((ch,i)=>`
+    <div class="card">
+      <h3>${ch.title}</h3>
+      <p>${ch.lessons.length} lessons · ${ch.questionCount} questions</p>
+      <div class="actions">
+        <button class="btn" onclick="openCh(${i})">Practice Quiz</button>
+        <a class="btn sec" href="games/chutes-and-ladders.html?grade=${g.grade}&course=${c.id}&chapter=${ch.id}">Chutes &amp; Ladders</a>
+      </div>
+    </div>`).join('');
+}
+function openCh(i){
+  const g = grades[activeGradeIdx], c = g.courses[0];
+  curCh = c.chapters[i];
+  curQs = window.EMBEDDED_QUESTION_BANKS[curCh.dataFile].questions;
+  qi = 0; score = 0;
+  document.getElementById('chTitle').textContent = curCh.title;
+  const vids = (window.CHAPTER_VIDEOS && window.CHAPTER_VIDEOS[curCh.dataFile]) || [];
+  const vl = document.getElementById('vidLink');
+  if(vids.length){ vl.href = vids[0].url; vl.style.display='inline-block'; } else { vl.style.display='none'; }
+  document.getElementById('gameLink').href = `games/chutes-and-ladders.html?grade=${g.grade}&course=${c.id}&chapter=${curCh.id}`;
+  document.getElementById('homeView').classList.add('hidden');
+  document.getElementById('quizView').classList.remove('hidden');
+  renderQ();
+}
+function renderQ(){
+  answered = false;
+  const q = curQs[qi];
+  document.getElementById('progress').textContent = `Question ${qi+1} of ${curQs.length} · ${q.difficulty.toUpperCase()}`;
+  document.getElementById('prompt').textContent = q.prompt;
+  document.getElementById('feedback').textContent = '';
+  document.getElementById('choices').innerHTML = q.choices.map((ch,idx)=>`<button class="choice" onclick="pick(${idx},this)">${ch}</button>`).join('');
+}
+function pick(idx, btn){
+  if(answered) return;
+  answered = true;
+  const q = curQs[qi];
+  const btns = document.querySelectorAll('.choice');
+  if(idx === q.correctIndex){ score++; btn.classList.add('correct'); document.getElementById('feedback').textContent = 'Correct! ' + q.solutionSteps.join(' '); }
+  else { btn.classList.add('wrong'); btns[q.correctIndex].classList.add('correct'); document.getElementById('feedback').textContent = 'Not quite. ' + q.solutionSteps.join(' '); }
+}
+function showHint(){ document.getElementById('feedback').textContent = 'Hint: ' + curQs[qi].hint; }
+function nextQ(){
+  if(qi < curQs.length - 1){ qi++; renderQ(); }
+  else {
+    if(window.AuthSync) window.AuthSync.recordScore({ studentName: 'Student', mode: 'quiz', chapterTitle: curCh.title, score, total: curQs.length, pct: Math.round((score/curQs.length)*100) });
+    goHome();
+  }
+}
+function goHome(){
+  document.getElementById('quizView').classList.add('hidden');
+  document.getElementById('homeView').classList.remove('hidden');
+}
+renderTabs(); renderHome();
+</script>
+</body>
+</html>

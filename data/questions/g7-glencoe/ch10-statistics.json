@@ -1,0 +1,228 @@
+{
+  "chapterId": "g7-ch10-statistics",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 10: Statistics",
+  "lessons": [
+    {
+      "code": "10-1",
+      "title": "Make Predictions",
+      "page": "301"
+    },
+    {
+      "code": "10-2",
+      "title": "Unbiased and Biased Samples",
+      "page": "306"
+    },
+    {
+      "code": "10-3",
+      "title": "Misleading Graphs and Statistics",
+      "page": "311"
+    },
+    {
+      "code": "10-4",
+      "title": "Compare Populations",
+      "page": "316"
+    },
+    {
+      "code": "10-5",
+      "title": "Select an Appropriate Display",
+      "page": "321"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch10-statistics.json",
+  "questions": [
+    {
+      "id": "g7-ch10-q01",
+      "prompt": "[G7 10-1] Make Predictions \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-1 (Make Predictions) on p. 301.",
+      "solutionSteps": [
+        "Apply the core rule from 10-1 Make Predictions to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch10-q02",
+      "prompt": "[G7 10-2] Unbiased and Biased Samples \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-2 (Unbiased and Biased Samples) on p. 306.",
+      "solutionSteps": [
+        "Apply the core rule from 10-2 Unbiased and Biased Samples to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch10-q03",
+      "prompt": "[G7 10-3] Misleading Graphs and Statistics \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-3 (Misleading Graphs and Statistics) on p. 311.",
+      "solutionSteps": [
+        "Apply the core rule from 10-3 Misleading Graphs and Statistics to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch10-q04",
+      "prompt": "[G7 10-4] Compare Populations \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-4 (Compare Populations) on p. 316.",
+      "solutionSteps": [
+        "Apply the core rule from 10-4 Compare Populations to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch10-q05",
+      "prompt": "[G7 10-5] Select an Appropriate Display \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-5 (Select an Appropriate Display) on p. 321.",
+      "solutionSteps": [
+        "Apply the core rule from 10-5 Select an Appropriate Display to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch10-q06",
+      "prompt": "[G7 10-1] Make Predictions \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-1 (Make Predictions) on p. 301.",
+      "solutionSteps": [
+        "Apply the core rule from 10-1 Make Predictions to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch10-q07",
+      "prompt": "[G7 10-2] Unbiased and Biased Samples \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-2 (Unbiased and Biased Samples) on p. 306.",
+      "solutionSteps": [
+        "Apply the core rule from 10-2 Unbiased and Biased Samples to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch10-q08",
+      "prompt": "[G7 10-3] Misleading Graphs and Statistics \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-3 (Misleading Graphs and Statistics) on p. 311.",
+      "solutionSteps": [
+        "Apply the core rule from 10-3 Misleading Graphs and Statistics to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch10-q09",
+      "prompt": "[G7 10-4] Compare Populations \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-4 (Compare Populations) on p. 316.",
+      "solutionSteps": [
+        "Apply the core rule from 10-4 Compare Populations to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch10-q10",
+      "prompt": "[G7 10-5] Select an Appropriate Display \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-5 (Select an Appropriate Display) on p. 321.",
+      "solutionSteps": [
+        "Apply the core rule from 10-5 Select an Appropriate Display to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch10-q11",
+      "prompt": "[G7 10-1] Make Predictions \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-1 (Make Predictions) on p. 301.",
+      "solutionSteps": [
+        "Apply the core rule from 10-1 Make Predictions to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch10-q12",
+      "prompt": "[G7 10-2] Unbiased and Biased Samples \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-2 (Unbiased and Biased Samples) on p. 306.",
+      "solutionSteps": [
+        "Apply the core rule from 10-2 Unbiased and Biased Samples to get 15."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

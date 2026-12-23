@@ -1,0 +1,238 @@
+{
+  "chapterId": "g7-ch09-probability",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 9: Probability",
+  "lessons": [
+    {
+      "code": "9-1",
+      "title": "Probability of Simple Events",
+      "page": "266"
+    },
+    {
+      "code": "9-2",
+      "title": "Theoretical and Experimental Probability",
+      "page": "271"
+    },
+    {
+      "code": "9-3",
+      "title": "Probability of Compound Events",
+      "page": "276"
+    },
+    {
+      "code": "9-4",
+      "title": "Simulations",
+      "page": "281"
+    },
+    {
+      "code": "9-5",
+      "title": "Fundamental Counting Principle",
+      "page": "286"
+    },
+    {
+      "code": "9-6",
+      "title": "Permutation",
+      "page": "291"
+    },
+    {
+      "code": "9-7",
+      "title": "Independent and Dependent Events",
+      "page": "296"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch09-probability.json",
+  "questions": [
+    {
+      "id": "g7-ch09-q01",
+      "prompt": "[G7 9-1] Probability of Simple Events \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-1 (Probability of Simple Events) on p. 266.",
+      "solutionSteps": [
+        "Apply the core rule from 9-1 Probability of Simple Events to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch09-q02",
+      "prompt": "[G7 9-2] Theoretical and Experimental Probability \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-2 (Theoretical and Experimental Probability) on p. 271.",
+      "solutionSteps": [
+        "Apply the core rule from 9-2 Theoretical and Experimental Probability to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch09-q03",
+      "prompt": "[G7 9-3] Probability of Compound Events \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-3 (Probability of Compound Events) on p. 276.",
+      "solutionSteps": [
+        "Apply the core rule from 9-3 Probability of Compound Events to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch09-q04",
+      "prompt": "[G7 9-4] Simulations \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-4 (Simulations) on p. 281.",
+      "solutionSteps": [
+        "Apply the core rule from 9-4 Simulations to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch09-q05",
+      "prompt": "[G7 9-5] Fundamental Counting Principle \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-5 (Fundamental Counting Principle) on p. 286.",
+      "solutionSteps": [
+        "Apply the core rule from 9-5 Fundamental Counting Principle to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch09-q06",
+      "prompt": "[G7 9-6] Permutation \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-6 (Permutation) on p. 291.",
+      "solutionSteps": [
+        "Apply the core rule from 9-6 Permutation to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch09-q07",
+      "prompt": "[G7 9-7] Independent and Dependent Events \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-7 (Independent and Dependent Events) on p. 296.",
+      "solutionSteps": [
+        "Apply the core rule from 9-7 Independent and Dependent Events to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch09-q08",
+      "prompt": "[G7 9-1] Probability of Simple Events \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-1 (Probability of Simple Events) on p. 266.",
+      "solutionSteps": [
+        "Apply the core rule from 9-1 Probability of Simple Events to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch09-q09",
+      "prompt": "[G7 9-2] Theoretical and Experimental Probability \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-2 (Theoretical and Experimental Probability) on p. 271.",
+      "solutionSteps": [
+        "Apply the core rule from 9-2 Theoretical and Experimental Probability to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch09-q10",
+      "prompt": "[G7 9-3] Probability of Compound Events \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-3 (Probability of Compound Events) on p. 276.",
+      "solutionSteps": [
+        "Apply the core rule from 9-3 Probability of Compound Events to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch09-q11",
+      "prompt": "[G7 9-4] Simulations \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-4 (Simulations) on p. 281.",
+      "solutionSteps": [
+        "Apply the core rule from 9-4 Simulations to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch09-q12",
+      "prompt": "[G7 9-5] Fundamental Counting Principle \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-5 (Fundamental Counting Principle) on p. 286.",
+      "solutionSteps": [
+        "Apply the core rule from 9-5 Fundamental Counting Principle to get 15."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

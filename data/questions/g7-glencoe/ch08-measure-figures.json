@@ -1,0 +1,243 @@
+{
+  "chapterId": "g7-ch08-measure-figures",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 8: Measure Figures",
+  "lessons": [
+    {
+      "code": "8-1",
+      "title": "Circumference",
+      "page": "226"
+    },
+    {
+      "code": "8-2",
+      "title": "Area of Circles",
+      "page": "231"
+    },
+    {
+      "code": "8-3",
+      "title": "Area of Composite Figures",
+      "page": "236"
+    },
+    {
+      "code": "8-4",
+      "title": "Volume of Prisms",
+      "page": "241"
+    },
+    {
+      "code": "8-5",
+      "title": "Volume of Pyramids",
+      "page": "246"
+    },
+    {
+      "code": "8-6",
+      "title": "Surface Area of Prisms",
+      "page": "251"
+    },
+    {
+      "code": "8-7",
+      "title": "Surface Area of Pyramids",
+      "page": "256"
+    },
+    {
+      "code": "8-8",
+      "title": "Volume and Surface Area of Composite Figures",
+      "page": "261"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch08-measure-figures.json",
+  "questions": [
+    {
+      "id": "g7-ch08-q01",
+      "prompt": "[G7 8-1] Circumference \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-1 (Circumference) on p. 226.",
+      "solutionSteps": [
+        "Apply the core rule from 8-1 Circumference to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch08-q02",
+      "prompt": "[G7 8-2] Area of Circles \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-2 (Area of Circles) on p. 231.",
+      "solutionSteps": [
+        "Apply the core rule from 8-2 Area of Circles to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch08-q03",
+      "prompt": "[G7 8-3] Area of Composite Figures \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-3 (Area of Composite Figures) on p. 236.",
+      "solutionSteps": [
+        "Apply the core rule from 8-3 Area of Composite Figures to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch08-q04",
+      "prompt": "[G7 8-4] Volume of Prisms \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-4 (Volume of Prisms) on p. 241.",
+      "solutionSteps": [
+        "Apply the core rule from 8-4 Volume of Prisms to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch08-q05",
+      "prompt": "[G7 8-5] Volume of Pyramids \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-5 (Volume of Pyramids) on p. 246.",
+      "solutionSteps": [
+        "Apply the core rule from 8-5 Volume of Pyramids to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch08-q06",
+      "prompt": "[G7 8-6] Surface Area of Prisms \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-6 (Surface Area of Prisms) on p. 251.",
+      "solutionSteps": [
+        "Apply the core rule from 8-6 Surface Area of Prisms to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch08-q07",
+      "prompt": "[G7 8-7] Surface Area of Pyramids \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-7 (Surface Area of Pyramids) on p. 256.",
+      "solutionSteps": [
+        "Apply the core rule from 8-7 Surface Area of Pyramids to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch08-q08",
+      "prompt": "[G7 8-8] Volume and Surface Area of Composite Figures \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-8 (Volume and Surface Area of Composite Figures) on p. 261.",
+      "solutionSteps": [
+        "Apply the core rule from 8-8 Volume and Surface Area of Composite Figures to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch08-q09",
+      "prompt": "[G7 8-1] Circumference \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-1 (Circumference) on p. 226.",
+      "solutionSteps": [
+        "Apply the core rule from 8-1 Circumference to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch08-q10",
+      "prompt": "[G7 8-2] Area of Circles \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-2 (Area of Circles) on p. 231.",
+      "solutionSteps": [
+        "Apply the core rule from 8-2 Area of Circles to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch08-q11",
+      "prompt": "[G7 8-3] Area of Composite Figures \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-3 (Area of Composite Figures) on p. 236.",
+      "solutionSteps": [
+        "Apply the core rule from 8-3 Area of Composite Figures to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch08-q12",
+      "prompt": "[G7 8-4] Volume of Prisms \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-4 (Volume of Prisms) on p. 241.",
+      "solutionSteps": [
+        "Apply the core rule from 8-4 Volume of Prisms to get 15."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "chapterId": "g7-ch01-ratio-proportional-reasoning",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 1: Ratio and Proportional Reasoning",
+  "lessons": [
+    {
+      "code": "1-1",
+      "title": "Rates",
+      "page": "1"
+    },
+    {
+      "code": "1-2",
+      "title": "Complex Fractions and Unit Rates",
+      "page": "6"
+    },
+    {
+      "code": "1-3",
+      "title": "Convert Unit Rates",
+      "page": "11"
+    },
+    {
+      "code": "1-4",
+      "title": "Proportional and Nonproportional Relationships",
+      "page": "16"
+    },
+    {
+      "code": "1-6",
+      "title": "Solve Proportional Relationships",
+      "page": "21"
+    },
+    {
+      "code": "1-7",
+      "title": "Constant Rate of Change",
+      "page": "26"
+    },
+    {
+      "code": "1-8",
+      "title": "Slope",
+      "page": "31"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch01-ratio-proportional-reasoning.json",
+  "questions": [
+    {
+      "id": "g7-ch01-q01",
+      "prompt": "[G7 1-1] Rates \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-1 (Rates) on p. 1.",
+      "solutionSteps": [
+        "Apply the core rule from 1-1 Rates to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch01-q02",
+      "prompt": "[G7 1-2] Complex Fractions and Unit Rates \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-2 (Complex Fractions and Unit Rates) on p. 6.",
+      "solutionSteps": [
+        "Apply the core rule from 1-2 Complex Fractions and Unit Rates to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch01-q03",
+      "prompt": "[G7 1-3] Convert Unit Rates \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-3 (Convert Unit Rates) on p. 11.",
+      "solutionSteps": [
+        "Apply the core rule from 1-3 Convert Unit Rates to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch01-q04",
+      "prompt": "[G7 1-4] Proportional and Nonproportional Relationships \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-4 (Proportional and Nonproportional Relationships) on p. 16.",
+      "solutionSteps": [
+        "Apply the core rule from 1-4 Proportional and Nonproportional Relationships to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch01-q05",
+      "prompt": "[G7 1-6] Solve Proportional Relationships \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-6 (Solve Proportional Relationships) on p. 21.",
+      "solutionSteps": [
+        "Apply the core rule from 1-6 Solve Proportional Relationships to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch01-q06",
+      "prompt": "[G7 1-7] Constant Rate of Change \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-7 (Constant Rate of Change) on p. 26.",
+      "solutionSteps": [
+        "Apply the core rule from 1-7 Constant Rate of Change to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch01-q07",
+      "prompt": "[G7 1-8] Slope \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-8 (Slope) on p. 31.",
+      "solutionSteps": [
+        "Apply the core rule from 1-8 Slope to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch01-q08",
+      "prompt": "[G7 1-1] Rates \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-1 (Rates) on p. 1.",
+      "solutionSteps": [
+        "Apply the core rule from 1-1 Rates to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch01-q09",
+      "prompt": "[G7 1-2] Complex Fractions and Unit Rates \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-2 (Complex Fractions and Unit Rates) on p. 6.",
+      "solutionSteps": [
+        "Apply the core rule from 1-2 Complex Fractions and Unit Rates to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch01-q10",
+      "prompt": "[G7 1-3] Convert Unit Rates \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-3 (Convert Unit Rates) on p. 11.",
+      "solutionSteps": [
+        "Apply the core rule from 1-3 Convert Unit Rates to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch01-q11",
+      "prompt": "[G7 1-4] Proportional and Nonproportional Relationships \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-4 (Proportional and Nonproportional Relationships) on p. 16.",
+      "solutionSteps": [
+        "Apply the core rule from 1-4 Proportional and Nonproportional Relationships to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch01-q12",
+      "prompt": "[G7 1-6] Solve Proportional Relationships \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-6 (Solve Proportional Relationships) on p. 21.",
+      "solutionSteps": [
+        "Apply the core rule from 1-6 Solve Proportional Relationships to get 15."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

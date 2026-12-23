@@ -1,0 +1,233 @@
+{
+  "chapterId": "g6-ch02-fractions-decimals-percents",
+  "grade": 6,
+  "course": "Glencoe Math Course 1",
+  "title": "Chapter 2: Fractions, Decimals, and Percents",
+  "lessons": [
+    {
+      "code": "2-1",
+      "title": "Decimals and Fractions",
+      "page": "31"
+    },
+    {
+      "code": "2-2",
+      "title": "Percents and Fractions",
+      "page": "36"
+    },
+    {
+      "code": "2-3",
+      "title": "Percents and Decimals",
+      "page": "41"
+    },
+    {
+      "code": "2-4",
+      "title": "Percents Greater than 100% and Percents Less than 1%",
+      "page": "46"
+    },
+    {
+      "code": "2-7",
+      "title": "Percent of a Number",
+      "page": "51"
+    },
+    {
+      "code": "2-8",
+      "title": "Solve Percent Problems",
+      "page": "56"
+    }
+  ],
+  "dataFile": "data/questions/g6-glencoe/ch02-fractions-decimals-percents.json",
+  "questions": [
+    {
+      "id": "g6-ch02-q01",
+      "prompt": "[G6 2-1] Decimals and Fractions \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 2-1 (Decimals and Fractions) on p. 31.",
+      "solutionSteps": [
+        "Apply the core rule from 2-1 Decimals and Fractions to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch02-q02",
+      "prompt": "[G6 2-2] Percents and Fractions \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 2-2 (Percents and Fractions) on p. 36.",
+      "solutionSteps": [
+        "Apply the core rule from 2-2 Percents and Fractions to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch02-q03",
+      "prompt": "[G6 2-3] Percents and Decimals \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 2-3 (Percents and Decimals) on p. 41.",
+      "solutionSteps": [
+        "Apply the core rule from 2-3 Percents and Decimals to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch02-q04",
+      "prompt": "[G6 2-4] Percents Greater than 100% and Percents Less than 1% \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 2-4 (Percents Greater than 100% and Percents Less than 1%) on p. 46.",
+      "solutionSteps": [
+        "Apply the core rule from 2-4 Percents Greater than 100% and Percents Less than 1% to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch02-q05",
+      "prompt": "[G6 2-7] Percent of a Number \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 2-7 (Percent of a Number) on p. 51.",
+      "solutionSteps": [
+        "Apply the core rule from 2-7 Percent of a Number to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch02-q06",
+      "prompt": "[G6 2-8] Solve Percent Problems \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 2-8 (Solve Percent Problems) on p. 56.",
+      "solutionSteps": [
+        "Apply the core rule from 2-8 Solve Percent Problems to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch02-q07",
+      "prompt": "[G6 2-1] Decimals and Fractions \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 2-1 (Decimals and Fractions) on p. 31.",
+      "solutionSteps": [
+        "Apply the core rule from 2-1 Decimals and Fractions to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch02-q08",
+      "prompt": "[G6 2-2] Percents and Fractions \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 2-2 (Percents and Fractions) on p. 36.",
+      "solutionSteps": [
+        "Apply the core rule from 2-2 Percents and Fractions to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch02-q09",
+      "prompt": "[G6 2-3] Percents and Decimals \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 2-3 (Percents and Decimals) on p. 41.",
+      "solutionSteps": [
+        "Apply the core rule from 2-3 Percents and Decimals to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch02-q10",
+      "prompt": "[G6 2-4] Percents Greater than 100% and Percents Less than 1% \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 2-4 (Percents Greater than 100% and Percents Less than 1%) on p. 46.",
+      "solutionSteps": [
+        "Apply the core rule from 2-4 Percents Greater than 100% and Percents Less than 1% to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch02-q11",
+      "prompt": "[G6 2-7] Percent of a Number \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 2-7 (Percent of a Number) on p. 51.",
+      "solutionSteps": [
+        "Apply the core rule from 2-7 Percent of a Number to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch02-q12",
+      "prompt": "[G6 2-8] Solve Percent Problems \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 2-8 (Solve Percent Problems) on p. 56.",
+      "solutionSteps": [
+        "Apply the core rule from 2-8 Solve Percent Problems to get 12."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

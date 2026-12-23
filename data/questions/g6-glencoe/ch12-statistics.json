@@ -1,0 +1,233 @@
+{
+  "chapterId": "g6-ch12-statistics",
+  "grade": 6,
+  "course": "Glencoe Math Course 1",
+  "title": "Chapter 12: Statistics",
+  "lessons": [
+    {
+      "code": "12-1",
+      "title": "Line Plots",
+      "page": "326"
+    },
+    {
+      "code": "12-2",
+      "title": "Histograms",
+      "page": "331"
+    },
+    {
+      "code": "12-3",
+      "title": "Box Plots",
+      "page": "336"
+    },
+    {
+      "code": "12-4",
+      "title": "Shape of Data Distribution",
+      "page": "341"
+    },
+    {
+      "code": "12-5",
+      "title": "Interpret Line Graphs",
+      "page": "346"
+    },
+    {
+      "code": "12-6",
+      "title": "Select an Appropriate Display",
+      "page": "351"
+    }
+  ],
+  "dataFile": "data/questions/g6-glencoe/ch12-statistics.json",
+  "questions": [
+    {
+      "id": "g6-ch12-q01",
+      "prompt": "[G6 12-1] Line Plots \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 12-1 (Line Plots) on p. 326.",
+      "solutionSteps": [
+        "Apply the core rule from 12-1 Line Plots to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch12-q02",
+      "prompt": "[G6 12-2] Histograms \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 12-2 (Histograms) on p. 331.",
+      "solutionSteps": [
+        "Apply the core rule from 12-2 Histograms to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch12-q03",
+      "prompt": "[G6 12-3] Box Plots \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 12-3 (Box Plots) on p. 336.",
+      "solutionSteps": [
+        "Apply the core rule from 12-3 Box Plots to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch12-q04",
+      "prompt": "[G6 12-4] Shape of Data Distribution \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 12-4 (Shape of Data Distribution) on p. 341.",
+      "solutionSteps": [
+        "Apply the core rule from 12-4 Shape of Data Distribution to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch12-q05",
+      "prompt": "[G6 12-5] Interpret Line Graphs \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 12-5 (Interpret Line Graphs) on p. 346.",
+      "solutionSteps": [
+        "Apply the core rule from 12-5 Interpret Line Graphs to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch12-q06",
+      "prompt": "[G6 12-6] Select an Appropriate Display \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 12-6 (Select an Appropriate Display) on p. 351.",
+      "solutionSteps": [
+        "Apply the core rule from 12-6 Select an Appropriate Display to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch12-q07",
+      "prompt": "[G6 12-1] Line Plots \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 12-1 (Line Plots) on p. 326.",
+      "solutionSteps": [
+        "Apply the core rule from 12-1 Line Plots to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch12-q08",
+      "prompt": "[G6 12-2] Histograms \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 12-2 (Histograms) on p. 331.",
+      "solutionSteps": [
+        "Apply the core rule from 12-2 Histograms to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch12-q09",
+      "prompt": "[G6 12-3] Box Plots \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 12-3 (Box Plots) on p. 336.",
+      "solutionSteps": [
+        "Apply the core rule from 12-3 Box Plots to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch12-q10",
+      "prompt": "[G6 12-4] Shape of Data Distribution \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 12-4 (Shape of Data Distribution) on p. 341.",
+      "solutionSteps": [
+        "Apply the core rule from 12-4 Shape of Data Distribution to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch12-q11",
+      "prompt": "[G6 12-5] Interpret Line Graphs \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 12-5 (Interpret Line Graphs) on p. 346.",
+      "solutionSteps": [
+        "Apply the core rule from 12-5 Interpret Line Graphs to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch12-q12",
+      "prompt": "[G6 12-6] Select an Appropriate Display \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 12-6 (Select an Appropriate Display) on p. 351.",
+      "solutionSteps": [
+        "Apply the core rule from 12-6 Select an Appropriate Display to get 12."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

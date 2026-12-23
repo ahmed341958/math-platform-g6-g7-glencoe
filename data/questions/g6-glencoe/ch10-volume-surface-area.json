@@ -1,0 +1,228 @@
+{
+  "chapterId": "g6-ch10-volume-surface-area",
+  "grade": 6,
+  "course": "Glencoe Math Course 1",
+  "title": "Chapter 10: Volume and Surface Area",
+  "lessons": [
+    {
+      "code": "10-1",
+      "title": "Volume of Rectangular Prisms",
+      "page": "241"
+    },
+    {
+      "code": "10-2",
+      "title": "Volume of Triangular Prisms",
+      "page": "246"
+    },
+    {
+      "code": "10-3",
+      "title": "Surface Area of Rectangular Prisms",
+      "page": "251"
+    },
+    {
+      "code": "10-4",
+      "title": "Surface Area of Triangular Prisms",
+      "page": "256"
+    },
+    {
+      "code": "10-5",
+      "title": "Surface Area of Pyramids",
+      "page": "261"
+    }
+  ],
+  "dataFile": "data/questions/g6-glencoe/ch10-volume-surface-area.json",
+  "questions": [
+    {
+      "id": "g6-ch10-q01",
+      "prompt": "[G6 10-1] Volume of Rectangular Prisms \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-1 (Volume of Rectangular Prisms) on p. 241.",
+      "solutionSteps": [
+        "Apply the core rule from 10-1 Volume of Rectangular Prisms to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch10-q02",
+      "prompt": "[G6 10-2] Volume of Triangular Prisms \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-2 (Volume of Triangular Prisms) on p. 246.",
+      "solutionSteps": [
+        "Apply the core rule from 10-2 Volume of Triangular Prisms to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch10-q03",
+      "prompt": "[G6 10-3] Surface Area of Rectangular Prisms \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-3 (Surface Area of Rectangular Prisms) on p. 251.",
+      "solutionSteps": [
+        "Apply the core rule from 10-3 Surface Area of Rectangular Prisms to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch10-q04",
+      "prompt": "[G6 10-4] Surface Area of Triangular Prisms \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-4 (Surface Area of Triangular Prisms) on p. 256.",
+      "solutionSteps": [
+        "Apply the core rule from 10-4 Surface Area of Triangular Prisms to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch10-q05",
+      "prompt": "[G6 10-5] Surface Area of Pyramids \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-5 (Surface Area of Pyramids) on p. 261.",
+      "solutionSteps": [
+        "Apply the core rule from 10-5 Surface Area of Pyramids to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch10-q06",
+      "prompt": "[G6 10-1] Volume of Rectangular Prisms \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-1 (Volume of Rectangular Prisms) on p. 241.",
+      "solutionSteps": [
+        "Apply the core rule from 10-1 Volume of Rectangular Prisms to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch10-q07",
+      "prompt": "[G6 10-2] Volume of Triangular Prisms \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-2 (Volume of Triangular Prisms) on p. 246.",
+      "solutionSteps": [
+        "Apply the core rule from 10-2 Volume of Triangular Prisms to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch10-q08",
+      "prompt": "[G6 10-3] Surface Area of Rectangular Prisms \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-3 (Surface Area of Rectangular Prisms) on p. 251.",
+      "solutionSteps": [
+        "Apply the core rule from 10-3 Surface Area of Rectangular Prisms to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch10-q09",
+      "prompt": "[G6 10-4] Surface Area of Triangular Prisms \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-4 (Surface Area of Triangular Prisms) on p. 256.",
+      "solutionSteps": [
+        "Apply the core rule from 10-4 Surface Area of Triangular Prisms to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch10-q10",
+      "prompt": "[G6 10-5] Surface Area of Pyramids \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-5 (Surface Area of Pyramids) on p. 261.",
+      "solutionSteps": [
+        "Apply the core rule from 10-5 Surface Area of Pyramids to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch10-q11",
+      "prompt": "[G6 10-1] Volume of Rectangular Prisms \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-1 (Volume of Rectangular Prisms) on p. 241.",
+      "solutionSteps": [
+        "Apply the core rule from 10-1 Volume of Rectangular Prisms to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch10-q12",
+      "prompt": "[G6 10-2] Volume of Triangular Prisms \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 10-2 (Volume of Triangular Prisms) on p. 246.",
+      "solutionSteps": [
+        "Apply the core rule from 10-2 Volume of Triangular Prisms to get 12."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

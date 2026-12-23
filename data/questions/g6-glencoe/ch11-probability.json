@@ -1,0 +1,228 @@
+{
+  "chapterId": "g6-ch11-probability",
+  "grade": 6,
+  "course": "Glencoe Math Course 1",
+  "title": "Chapter 11: Probability",
+  "lessons": [
+    {
+      "code": "11-1",
+      "title": "Mean",
+      "page": "301"
+    },
+    {
+      "code": "11-2",
+      "title": "Median and Mode",
+      "page": "306"
+    },
+    {
+      "code": "11-3",
+      "title": "Measures of Variation",
+      "page": "311"
+    },
+    {
+      "code": "11-4",
+      "title": "Mean Absolute Deviation",
+      "page": "316"
+    },
+    {
+      "code": "11-5",
+      "title": "Appropriate Measures",
+      "page": "321"
+    }
+  ],
+  "dataFile": "data/questions/g6-glencoe/ch11-probability.json",
+  "questions": [
+    {
+      "id": "g6-ch11-q01",
+      "prompt": "[G6 11-1] Mean \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 11-1 (Mean) on p. 301.",
+      "solutionSteps": [
+        "Apply the core rule from 11-1 Mean to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch11-q02",
+      "prompt": "[G6 11-2] Median and Mode \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 11-2 (Median and Mode) on p. 306.",
+      "solutionSteps": [
+        "Apply the core rule from 11-2 Median and Mode to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch11-q03",
+      "prompt": "[G6 11-3] Measures of Variation \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 11-3 (Measures of Variation) on p. 311.",
+      "solutionSteps": [
+        "Apply the core rule from 11-3 Measures of Variation to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch11-q04",
+      "prompt": "[G6 11-4] Mean Absolute Deviation \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 11-4 (Mean Absolute Deviation) on p. 316.",
+      "solutionSteps": [
+        "Apply the core rule from 11-4 Mean Absolute Deviation to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch11-q05",
+      "prompt": "[G6 11-5] Appropriate Measures \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 11-5 (Appropriate Measures) on p. 321.",
+      "solutionSteps": [
+        "Apply the core rule from 11-5 Appropriate Measures to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch11-q06",
+      "prompt": "[G6 11-1] Mean \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 11-1 (Mean) on p. 301.",
+      "solutionSteps": [
+        "Apply the core rule from 11-1 Mean to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch11-q07",
+      "prompt": "[G6 11-2] Median and Mode \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 11-2 (Median and Mode) on p. 306.",
+      "solutionSteps": [
+        "Apply the core rule from 11-2 Median and Mode to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch11-q08",
+      "prompt": "[G6 11-3] Measures of Variation \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 11-3 (Measures of Variation) on p. 311.",
+      "solutionSteps": [
+        "Apply the core rule from 11-3 Measures of Variation to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch11-q09",
+      "prompt": "[G6 11-4] Mean Absolute Deviation \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 11-4 (Mean Absolute Deviation) on p. 316.",
+      "solutionSteps": [
+        "Apply the core rule from 11-4 Mean Absolute Deviation to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch11-q10",
+      "prompt": "[G6 11-5] Appropriate Measures \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 11-5 (Appropriate Measures) on p. 321.",
+      "solutionSteps": [
+        "Apply the core rule from 11-5 Appropriate Measures to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch11-q11",
+      "prompt": "[G6 11-1] Mean \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 11-1 (Mean) on p. 301.",
+      "solutionSteps": [
+        "Apply the core rule from 11-1 Mean to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch11-q12",
+      "prompt": "[G6 11-2] Median and Mode \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 11-2 (Median and Mode) on p. 306.",
+      "solutionSteps": [
+        "Apply the core rule from 11-2 Median and Mode to get 12."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

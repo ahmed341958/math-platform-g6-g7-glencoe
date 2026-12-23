@@ -1,0 +1,238 @@
+{
+  "chapterId": "g6-ch08-functions-inequalities",
+  "grade": 6,
+  "course": "Glencoe Math Course 1",
+  "title": "Chapter 8: Functions and Inequalities",
+  "lessons": [
+    {
+      "code": "8-1",
+      "title": "Function Tables",
+      "page": "266"
+    },
+    {
+      "code": "8-2",
+      "title": "Function Rules",
+      "page": "271"
+    },
+    {
+      "code": "8-3",
+      "title": "Functions and Equations",
+      "page": "276"
+    },
+    {
+      "code": "8-4",
+      "title": "Multiple Representations of Functions",
+      "page": "281"
+    },
+    {
+      "code": "8-5",
+      "title": "Inequalities",
+      "page": "286"
+    },
+    {
+      "code": "8-6",
+      "title": "Write and Graph Inequalities",
+      "page": "291"
+    },
+    {
+      "code": "8-7",
+      "title": "Solve One-Step Inequalities",
+      "page": "296"
+    }
+  ],
+  "dataFile": "data/questions/g6-glencoe/ch08-functions-inequalities.json",
+  "questions": [
+    {
+      "id": "g6-ch08-q01",
+      "prompt": "[G6 8-1] Function Tables \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-1 (Function Tables) on p. 266.",
+      "solutionSteps": [
+        "Apply the core rule from 8-1 Function Tables to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch08-q02",
+      "prompt": "[G6 8-2] Function Rules \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-2 (Function Rules) on p. 271.",
+      "solutionSteps": [
+        "Apply the core rule from 8-2 Function Rules to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch08-q03",
+      "prompt": "[G6 8-3] Functions and Equations \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-3 (Functions and Equations) on p. 276.",
+      "solutionSteps": [
+        "Apply the core rule from 8-3 Functions and Equations to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch08-q04",
+      "prompt": "[G6 8-4] Multiple Representations of Functions \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-4 (Multiple Representations of Functions) on p. 281.",
+      "solutionSteps": [
+        "Apply the core rule from 8-4 Multiple Representations of Functions to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch08-q05",
+      "prompt": "[G6 8-5] Inequalities \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-5 (Inequalities) on p. 286.",
+      "solutionSteps": [
+        "Apply the core rule from 8-5 Inequalities to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch08-q06",
+      "prompt": "[G6 8-6] Write and Graph Inequalities \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-6 (Write and Graph Inequalities) on p. 291.",
+      "solutionSteps": [
+        "Apply the core rule from 8-6 Write and Graph Inequalities to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch08-q07",
+      "prompt": "[G6 8-7] Solve One-Step Inequalities \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-7 (Solve One-Step Inequalities) on p. 296.",
+      "solutionSteps": [
+        "Apply the core rule from 8-7 Solve One-Step Inequalities to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch08-q08",
+      "prompt": "[G6 8-1] Function Tables \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-1 (Function Tables) on p. 266.",
+      "solutionSteps": [
+        "Apply the core rule from 8-1 Function Tables to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch08-q09",
+      "prompt": "[G6 8-2] Function Rules \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-2 (Function Rules) on p. 271.",
+      "solutionSteps": [
+        "Apply the core rule from 8-2 Function Rules to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch08-q10",
+      "prompt": "[G6 8-3] Functions and Equations \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-3 (Functions and Equations) on p. 276.",
+      "solutionSteps": [
+        "Apply the core rule from 8-3 Functions and Equations to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch08-q11",
+      "prompt": "[G6 8-4] Multiple Representations of Functions \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-4 (Multiple Representations of Functions) on p. 281.",
+      "solutionSteps": [
+        "Apply the core rule from 8-4 Multiple Representations of Functions to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch08-q12",
+      "prompt": "[G6 8-5] Inequalities \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 8-5 (Inequalities) on p. 286.",
+      "solutionSteps": [
+        "Apply the core rule from 8-5 Inequalities to get 12."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

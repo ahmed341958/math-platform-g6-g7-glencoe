@@ -1,0 +1,243 @@
+{
+  "chapterId": "g7-ch06-equations-inequalities",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 6: Equations and Inequalities",
+  "lessons": [
+    {
+      "code": "6-1",
+      "title": "Solve One-Step Addition and Subtraction Equations",
+      "page": "186"
+    },
+    {
+      "code": "6-2",
+      "title": "Multiplication and Division Equations",
+      "page": "191"
+    },
+    {
+      "code": "6-3",
+      "title": "Solve Equations with Rational Coefficients",
+      "page": "196"
+    },
+    {
+      "code": "6-4",
+      "title": "Solve Two-Step Equations",
+      "page": "201"
+    },
+    {
+      "code": "6-5",
+      "title": "More Two-Step Equations",
+      "page": "206"
+    },
+    {
+      "code": "6-6",
+      "title": "Solve Inequalities by Addition or Subtraction",
+      "page": "211"
+    },
+    {
+      "code": "6-7",
+      "title": "Solve Inequalities by Multiplication or Division",
+      "page": "216"
+    },
+    {
+      "code": "6-8",
+      "title": "Solve Two-Step Inequalities",
+      "page": "221"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch06-equations-inequalities.json",
+  "questions": [
+    {
+      "id": "g7-ch06-q01",
+      "prompt": "[G7 6-1] Solve One-Step Addition and Subtraction Equations \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 6-1 (Solve One-Step Addition and Subtraction Equations) on p. 186.",
+      "solutionSteps": [
+        "Apply the core rule from 6-1 Solve One-Step Addition and Subtraction Equations to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch06-q02",
+      "prompt": "[G7 6-2] Multiplication and Division Equations \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 6-2 (Multiplication and Division Equations) on p. 191.",
+      "solutionSteps": [
+        "Apply the core rule from 6-2 Multiplication and Division Equations to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch06-q03",
+      "prompt": "[G7 6-3] Solve Equations with Rational Coefficients \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 6-3 (Solve Equations with Rational Coefficients) on p. 196.",
+      "solutionSteps": [
+        "Apply the core rule from 6-3 Solve Equations with Rational Coefficients to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch06-q04",
+      "prompt": "[G7 6-4] Solve Two-Step Equations \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 6-4 (Solve Two-Step Equations) on p. 201.",
+      "solutionSteps": [
+        "Apply the core rule from 6-4 Solve Two-Step Equations to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch06-q05",
+      "prompt": "[G7 6-5] More Two-Step Equations \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 6-5 (More Two-Step Equations) on p. 206.",
+      "solutionSteps": [
+        "Apply the core rule from 6-5 More Two-Step Equations to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch06-q06",
+      "prompt": "[G7 6-6] Solve Inequalities by Addition or Subtraction \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 6-6 (Solve Inequalities by Addition or Subtraction) on p. 211.",
+      "solutionSteps": [
+        "Apply the core rule from 6-6 Solve Inequalities by Addition or Subtraction to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch06-q07",
+      "prompt": "[G7 6-7] Solve Inequalities by Multiplication or Division \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 6-7 (Solve Inequalities by Multiplication or Division) on p. 216.",
+      "solutionSteps": [
+        "Apply the core rule from 6-7 Solve Inequalities by Multiplication or Division to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch06-q08",
+      "prompt": "[G7 6-8] Solve Two-Step Inequalities \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 6-8 (Solve Two-Step Inequalities) on p. 221.",
+      "solutionSteps": [
+        "Apply the core rule from 6-8 Solve Two-Step Inequalities to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch06-q09",
+      "prompt": "[G7 6-1] Solve One-Step Addition and Subtraction Equations \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 6-1 (Solve One-Step Addition and Subtraction Equations) on p. 186.",
+      "solutionSteps": [
+        "Apply the core rule from 6-1 Solve One-Step Addition and Subtraction Equations to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch06-q10",
+      "prompt": "[G7 6-2] Multiplication and Division Equations \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 6-2 (Multiplication and Division Equations) on p. 191.",
+      "solutionSteps": [
+        "Apply the core rule from 6-2 Multiplication and Division Equations to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch06-q11",
+      "prompt": "[G7 6-3] Solve Equations with Rational Coefficients \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 6-3 (Solve Equations with Rational Coefficients) on p. 196.",
+      "solutionSteps": [
+        "Apply the core rule from 6-3 Solve Equations with Rational Coefficients to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch06-q12",
+      "prompt": "[G7 6-4] Solve Two-Step Equations \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 6-4 (Solve Two-Step Equations) on p. 201.",
+      "solutionSteps": [
+        "Apply the core rule from 6-4 Solve Two-Step Equations to get 15."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

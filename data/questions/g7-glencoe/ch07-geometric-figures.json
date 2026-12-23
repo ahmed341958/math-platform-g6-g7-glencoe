@@ -1,0 +1,228 @@
+{
+  "chapterId": "g7-ch07-geometric-figures",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 7: Geometric Figures",
+  "lessons": [
+    {
+      "code": "7-1",
+      "title": "Classify Angles",
+      "page": "161"
+    },
+    {
+      "code": "7-2",
+      "title": "Complementary and Supplementary Angles",
+      "page": "166"
+    },
+    {
+      "code": "7-3",
+      "title": "Triangles",
+      "page": "171"
+    },
+    {
+      "code": "7-4",
+      "title": "Scale Drawings",
+      "page": "176"
+    },
+    {
+      "code": "7-5",
+      "title": "Draw Three-Dimensional Figures",
+      "page": "181"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch07-geometric-figures.json",
+  "questions": [
+    {
+      "id": "g7-ch07-q01",
+      "prompt": "[G7 7-1] Classify Angles \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 7-1 (Classify Angles) on p. 161.",
+      "solutionSteps": [
+        "Apply the core rule from 7-1 Classify Angles to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch07-q02",
+      "prompt": "[G7 7-2] Complementary and Supplementary Angles \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 7-2 (Complementary and Supplementary Angles) on p. 166.",
+      "solutionSteps": [
+        "Apply the core rule from 7-2 Complementary and Supplementary Angles to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch07-q03",
+      "prompt": "[G7 7-3] Triangles \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 7-3 (Triangles) on p. 171.",
+      "solutionSteps": [
+        "Apply the core rule from 7-3 Triangles to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch07-q04",
+      "prompt": "[G7 7-4] Scale Drawings \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 7-4 (Scale Drawings) on p. 176.",
+      "solutionSteps": [
+        "Apply the core rule from 7-4 Scale Drawings to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch07-q05",
+      "prompt": "[G7 7-5] Draw Three-Dimensional Figures \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 7-5 (Draw Three-Dimensional Figures) on p. 181.",
+      "solutionSteps": [
+        "Apply the core rule from 7-5 Draw Three-Dimensional Figures to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch07-q06",
+      "prompt": "[G7 7-1] Classify Angles \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 7-1 (Classify Angles) on p. 161.",
+      "solutionSteps": [
+        "Apply the core rule from 7-1 Classify Angles to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch07-q07",
+      "prompt": "[G7 7-2] Complementary and Supplementary Angles \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 7-2 (Complementary and Supplementary Angles) on p. 166.",
+      "solutionSteps": [
+        "Apply the core rule from 7-2 Complementary and Supplementary Angles to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch07-q08",
+      "prompt": "[G7 7-3] Triangles \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 7-3 (Triangles) on p. 171.",
+      "solutionSteps": [
+        "Apply the core rule from 7-3 Triangles to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch07-q09",
+      "prompt": "[G7 7-4] Scale Drawings \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 7-4 (Scale Drawings) on p. 176.",
+      "solutionSteps": [
+        "Apply the core rule from 7-4 Scale Drawings to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch07-q10",
+      "prompt": "[G7 7-5] Draw Three-Dimensional Figures \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 7-5 (Draw Three-Dimensional Figures) on p. 181.",
+      "solutionSteps": [
+        "Apply the core rule from 7-5 Draw Three-Dimensional Figures to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch07-q11",
+      "prompt": "[G7 7-1] Classify Angles \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 7-1 (Classify Angles) on p. 161.",
+      "solutionSteps": [
+        "Apply the core rule from 7-1 Classify Angles to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch07-q12",
+      "prompt": "[G7 7-2] Complementary and Supplementary Angles \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 7-2 (Complementary and Supplementary Angles) on p. 166.",
+      "solutionSteps": [
+        "Apply the core rule from 7-2 Complementary and Supplementary Angles to get 15."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "chapterId": "g7-ch04-rational-numbers",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 4: Rational Numbers",
+  "lessons": [
+    {
+      "code": "4-1",
+      "title": "Terminating and Repeating Decimals",
+      "page": "96"
+    },
+    {
+      "code": "4-2",
+      "title": "Compare and Order Rational Numbers",
+      "page": "101"
+    },
+    {
+      "code": "4-3",
+      "title": "Add and Subtract Like Fractions",
+      "page": "106"
+    },
+    {
+      "code": "4-4",
+      "title": "Add and Subtract Unlike Fractions",
+      "page": "111"
+    },
+    {
+      "code": "4-5",
+      "title": "Add and Subtract Mixed Numbers",
+      "page": "116"
+    },
+    {
+      "code": "4-6",
+      "title": "Multiply Fractions",
+      "page": "121"
+    },
+    {
+      "code": "4-8",
+      "title": "Divide Fractions",
+      "page": "126"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch04-rational-numbers.json",
+  "questions": [
+    {
+      "id": "g7-ch04-q01",
+      "prompt": "[G7 4-1] Terminating and Repeating Decimals \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-1 (Terminating and Repeating Decimals) on p. 96.",
+      "solutionSteps": [
+        "Apply the core rule from 4-1 Terminating and Repeating Decimals to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch04-q02",
+      "prompt": "[G7 4-2] Compare and Order Rational Numbers \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-2 (Compare and Order Rational Numbers) on p. 101.",
+      "solutionSteps": [
+        "Apply the core rule from 4-2 Compare and Order Rational Numbers to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch04-q03",
+      "prompt": "[G7 4-3] Add and Subtract Like Fractions \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-3 (Add and Subtract Like Fractions) on p. 106.",
+      "solutionSteps": [
+        "Apply the core rule from 4-3 Add and Subtract Like Fractions to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch04-q04",
+      "prompt": "[G7 4-4] Add and Subtract Unlike Fractions \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-4 (Add and Subtract Unlike Fractions) on p. 111.",
+      "solutionSteps": [
+        "Apply the core rule from 4-4 Add and Subtract Unlike Fractions to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch04-q05",
+      "prompt": "[G7 4-5] Add and Subtract Mixed Numbers \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-5 (Add and Subtract Mixed Numbers) on p. 116.",
+      "solutionSteps": [
+        "Apply the core rule from 4-5 Add and Subtract Mixed Numbers to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch04-q06",
+      "prompt": "[G7 4-6] Multiply Fractions \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-6 (Multiply Fractions) on p. 121.",
+      "solutionSteps": [
+        "Apply the core rule from 4-6 Multiply Fractions to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch04-q07",
+      "prompt": "[G7 4-8] Divide Fractions \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-8 (Divide Fractions) on p. 126.",
+      "solutionSteps": [
+        "Apply the core rule from 4-8 Divide Fractions to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch04-q08",
+      "prompt": "[G7 4-1] Terminating and Repeating Decimals \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-1 (Terminating and Repeating Decimals) on p. 96.",
+      "solutionSteps": [
+        "Apply the core rule from 4-1 Terminating and Repeating Decimals to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch04-q09",
+      "prompt": "[G7 4-2] Compare and Order Rational Numbers \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-2 (Compare and Order Rational Numbers) on p. 101.",
+      "solutionSteps": [
+        "Apply the core rule from 4-2 Compare and Order Rational Numbers to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch04-q10",
+      "prompt": "[G7 4-3] Add and Subtract Like Fractions \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-3 (Add and Subtract Like Fractions) on p. 106.",
+      "solutionSteps": [
+        "Apply the core rule from 4-3 Add and Subtract Like Fractions to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch04-q11",
+      "prompt": "[G7 4-4] Add and Subtract Unlike Fractions \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-4 (Add and Subtract Unlike Fractions) on p. 111.",
+      "solutionSteps": [
+        "Apply the core rule from 4-4 Add and Subtract Unlike Fractions to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch04-q12",
+      "prompt": "[G7 4-5] Add and Subtract Mixed Numbers \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-5 (Add and Subtract Mixed Numbers) on p. 116.",
+      "solutionSteps": [
+        "Apply the core rule from 4-5 Add and Subtract Mixed Numbers to get 15."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

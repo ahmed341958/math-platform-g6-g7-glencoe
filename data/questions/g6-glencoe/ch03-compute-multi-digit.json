@@ -1,0 +1,233 @@
+{
+  "chapterId": "g6-ch03-compute-multi-digit",
+  "grade": 6,
+  "course": "Glencoe Math Course 1",
+  "title": "Chapter 3: Compute with Multi-Digit Numbers",
+  "lessons": [
+    {
+      "code": "3-1",
+      "title": "Add and Subtract Decimals",
+      "page": "61"
+    },
+    {
+      "code": "3-3",
+      "title": "Multiply Decimals by Whole Numbers",
+      "page": "66"
+    },
+    {
+      "code": "3-4",
+      "title": "Multiply Decimals by Decimals",
+      "page": "71"
+    },
+    {
+      "code": "3-5",
+      "title": "Divide Multi-Digit Numbers",
+      "page": "76"
+    },
+    {
+      "code": "3-7",
+      "title": "Divide Decimals by Whole Numbers",
+      "page": "81"
+    },
+    {
+      "code": "3-8",
+      "title": "Divide Decimals by Decimals",
+      "page": "86"
+    }
+  ],
+  "dataFile": "data/questions/g6-glencoe/ch03-compute-multi-digit.json",
+  "questions": [
+    {
+      "id": "g6-ch03-q01",
+      "prompt": "[G6 3-1] Add and Subtract Decimals \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-1 (Add and Subtract Decimals) on p. 61.",
+      "solutionSteps": [
+        "Apply the core rule from 3-1 Add and Subtract Decimals to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch03-q02",
+      "prompt": "[G6 3-3] Multiply Decimals by Whole Numbers \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-3 (Multiply Decimals by Whole Numbers) on p. 66.",
+      "solutionSteps": [
+        "Apply the core rule from 3-3 Multiply Decimals by Whole Numbers to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch03-q03",
+      "prompt": "[G6 3-4] Multiply Decimals by Decimals \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-4 (Multiply Decimals by Decimals) on p. 71.",
+      "solutionSteps": [
+        "Apply the core rule from 3-4 Multiply Decimals by Decimals to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch03-q04",
+      "prompt": "[G6 3-5] Divide Multi-Digit Numbers \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-5 (Divide Multi-Digit Numbers) on p. 76.",
+      "solutionSteps": [
+        "Apply the core rule from 3-5 Divide Multi-Digit Numbers to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch03-q05",
+      "prompt": "[G6 3-7] Divide Decimals by Whole Numbers \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-7 (Divide Decimals by Whole Numbers) on p. 81.",
+      "solutionSteps": [
+        "Apply the core rule from 3-7 Divide Decimals by Whole Numbers to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch03-q06",
+      "prompt": "[G6 3-8] Divide Decimals by Decimals \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-8 (Divide Decimals by Decimals) on p. 86.",
+      "solutionSteps": [
+        "Apply the core rule from 3-8 Divide Decimals by Decimals to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch03-q07",
+      "prompt": "[G6 3-1] Add and Subtract Decimals \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-1 (Add and Subtract Decimals) on p. 61.",
+      "solutionSteps": [
+        "Apply the core rule from 3-1 Add and Subtract Decimals to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch03-q08",
+      "prompt": "[G6 3-3] Multiply Decimals by Whole Numbers \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-3 (Multiply Decimals by Whole Numbers) on p. 66.",
+      "solutionSteps": [
+        "Apply the core rule from 3-3 Multiply Decimals by Whole Numbers to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch03-q09",
+      "prompt": "[G6 3-4] Multiply Decimals by Decimals \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-4 (Multiply Decimals by Decimals) on p. 71.",
+      "solutionSteps": [
+        "Apply the core rule from 3-4 Multiply Decimals by Decimals to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch03-q10",
+      "prompt": "[G6 3-5] Divide Multi-Digit Numbers \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-5 (Divide Multi-Digit Numbers) on p. 76.",
+      "solutionSteps": [
+        "Apply the core rule from 3-5 Divide Multi-Digit Numbers to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch03-q11",
+      "prompt": "[G6 3-7] Divide Decimals by Whole Numbers \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-7 (Divide Decimals by Whole Numbers) on p. 81.",
+      "solutionSteps": [
+        "Apply the core rule from 3-7 Divide Decimals by Whole Numbers to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch03-q12",
+      "prompt": "[G6 3-8] Divide Decimals by Decimals \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-8 (Divide Decimals by Decimals) on p. 86.",
+      "solutionSteps": [
+        "Apply the core rule from 3-8 Divide Decimals by Decimals to get 12."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

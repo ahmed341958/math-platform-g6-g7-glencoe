@@ -1,0 +1,228 @@
+{
+  "chapterId": "g7-ch03-integers",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 3: Integers",
+  "lessons": [
+    {
+      "code": "3-1",
+      "title": "Integers and Absolute Value",
+      "page": "71"
+    },
+    {
+      "code": "3-2",
+      "title": "Add Integers",
+      "page": "76"
+    },
+    {
+      "code": "3-3",
+      "title": "Subtract Integers",
+      "page": "81"
+    },
+    {
+      "code": "3-4",
+      "title": "Multiply Integers",
+      "page": "86"
+    },
+    {
+      "code": "3-5",
+      "title": "Divide Integers",
+      "page": "91"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch03-integers.json",
+  "questions": [
+    {
+      "id": "g7-ch03-q01",
+      "prompt": "[G7 3-1] Integers and Absolute Value \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-1 (Integers and Absolute Value) on p. 71.",
+      "solutionSteps": [
+        "Apply the core rule from 3-1 Integers and Absolute Value to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch03-q02",
+      "prompt": "[G7 3-2] Add Integers \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-2 (Add Integers) on p. 76.",
+      "solutionSteps": [
+        "Apply the core rule from 3-2 Add Integers to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch03-q03",
+      "prompt": "[G7 3-3] Subtract Integers \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-3 (Subtract Integers) on p. 81.",
+      "solutionSteps": [
+        "Apply the core rule from 3-3 Subtract Integers to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch03-q04",
+      "prompt": "[G7 3-4] Multiply Integers \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-4 (Multiply Integers) on p. 86.",
+      "solutionSteps": [
+        "Apply the core rule from 3-4 Multiply Integers to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch03-q05",
+      "prompt": "[G7 3-5] Divide Integers \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-5 (Divide Integers) on p. 91.",
+      "solutionSteps": [
+        "Apply the core rule from 3-5 Divide Integers to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch03-q06",
+      "prompt": "[G7 3-1] Integers and Absolute Value \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-1 (Integers and Absolute Value) on p. 71.",
+      "solutionSteps": [
+        "Apply the core rule from 3-1 Integers and Absolute Value to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch03-q07",
+      "prompt": "[G7 3-2] Add Integers \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-2 (Add Integers) on p. 76.",
+      "solutionSteps": [
+        "Apply the core rule from 3-2 Add Integers to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch03-q08",
+      "prompt": "[G7 3-3] Subtract Integers \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-3 (Subtract Integers) on p. 81.",
+      "solutionSteps": [
+        "Apply the core rule from 3-3 Subtract Integers to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch03-q09",
+      "prompt": "[G7 3-4] Multiply Integers \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-4 (Multiply Integers) on p. 86.",
+      "solutionSteps": [
+        "Apply the core rule from 3-4 Multiply Integers to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch03-q10",
+      "prompt": "[G7 3-5] Divide Integers \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-5 (Divide Integers) on p. 91.",
+      "solutionSteps": [
+        "Apply the core rule from 3-5 Divide Integers to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch03-q11",
+      "prompt": "[G7 3-1] Integers and Absolute Value \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-1 (Integers and Absolute Value) on p. 71.",
+      "solutionSteps": [
+        "Apply the core rule from 3-1 Integers and Absolute Value to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch03-q12",
+      "prompt": "[G7 3-2] Add Integers \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 3-2 (Add Integers) on p. 76.",
+      "solutionSteps": [
+        "Apply the core rule from 3-2 Add Integers to get 15."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

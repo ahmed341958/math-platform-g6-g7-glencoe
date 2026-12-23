@@ -1,0 +1,233 @@
+{
+  "chapterId": "g6-ch01-ratios-rates",
+  "grade": 6,
+  "course": "Glencoe Math Course 1",
+  "title": "Chapter 1: Ratios and Rates",
+  "lessons": [
+    {
+      "code": "1-1",
+      "title": "Factors and Multiples",
+      "page": "1"
+    },
+    {
+      "code": "1-2",
+      "title": "Ratios",
+      "page": "6"
+    },
+    {
+      "code": "1-3",
+      "title": "Rates",
+      "page": "11"
+    },
+    {
+      "code": "1-4",
+      "title": "Ratio Tables",
+      "page": "16"
+    },
+    {
+      "code": "1-6",
+      "title": "Equivalent Ratios",
+      "page": "21"
+    },
+    {
+      "code": "1-7",
+      "title": "Ratios and Rates Problems",
+      "page": "26"
+    }
+  ],
+  "dataFile": "data/questions/g6-glencoe/ch01-ratios-rates.json",
+  "questions": [
+    {
+      "id": "g6-ch01-q01",
+      "prompt": "[G6 1-1] Factors and Multiples \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-1 (Factors and Multiples) on p. 1.",
+      "solutionSteps": [
+        "Apply the core rule from 1-1 Factors and Multiples to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch01-q02",
+      "prompt": "[G6 1-2] Ratios \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-2 (Ratios) on p. 6.",
+      "solutionSteps": [
+        "Apply the core rule from 1-2 Ratios to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch01-q03",
+      "prompt": "[G6 1-3] Rates \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-3 (Rates) on p. 11.",
+      "solutionSteps": [
+        "Apply the core rule from 1-3 Rates to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch01-q04",
+      "prompt": "[G6 1-4] Ratio Tables \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-4 (Ratio Tables) on p. 16.",
+      "solutionSteps": [
+        "Apply the core rule from 1-4 Ratio Tables to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch01-q05",
+      "prompt": "[G6 1-6] Equivalent Ratios \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-6 (Equivalent Ratios) on p. 21.",
+      "solutionSteps": [
+        "Apply the core rule from 1-6 Equivalent Ratios to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch01-q06",
+      "prompt": "[G6 1-7] Ratios and Rates Problems \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-7 (Ratios and Rates Problems) on p. 26.",
+      "solutionSteps": [
+        "Apply the core rule from 1-7 Ratios and Rates Problems to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch01-q07",
+      "prompt": "[G6 1-1] Factors and Multiples \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-1 (Factors and Multiples) on p. 1.",
+      "solutionSteps": [
+        "Apply the core rule from 1-1 Factors and Multiples to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch01-q08",
+      "prompt": "[G6 1-2] Ratios \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-2 (Ratios) on p. 6.",
+      "solutionSteps": [
+        "Apply the core rule from 1-2 Ratios to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch01-q09",
+      "prompt": "[G6 1-3] Rates \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-3 (Rates) on p. 11.",
+      "solutionSteps": [
+        "Apply the core rule from 1-3 Rates to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch01-q10",
+      "prompt": "[G6 1-4] Ratio Tables \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-4 (Ratio Tables) on p. 16.",
+      "solutionSteps": [
+        "Apply the core rule from 1-4 Ratio Tables to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch01-q11",
+      "prompt": "[G6 1-6] Equivalent Ratios \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-6 (Equivalent Ratios) on p. 21.",
+      "solutionSteps": [
+        "Apply the core rule from 1-6 Equivalent Ratios to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch01-q12",
+      "prompt": "[G6 1-7] Ratios and Rates Problems \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 1-7 (Ratios and Rates Problems) on p. 26.",
+      "solutionSteps": [
+        "Apply the core rule from 1-7 Ratios and Rates Problems to get 12."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "chapterId": "g6-ch04-multiply-divide-fractions",
+  "grade": 6,
+  "course": "Glencoe Math Course 1",
+  "title": "Chapter 4: Multiply and Divide Fractions",
+  "lessons": [
+    {
+      "code": "4-2",
+      "title": "Multiply Fractions by Whole Numbers",
+      "page": "91"
+    },
+    {
+      "code": "4-3",
+      "title": "Multiply Fractions",
+      "page": "96"
+    },
+    {
+      "code": "4-4",
+      "title": "Multiply Mixed Numbers",
+      "page": "101"
+    },
+    {
+      "code": "4-5",
+      "title": "Convert Customary Units",
+      "page": "106"
+    },
+    {
+      "code": "4-6",
+      "title": "Divide Whole Numbers by Fractions",
+      "page": "111"
+    },
+    {
+      "code": "4-7",
+      "title": "Divide Fractions",
+      "page": "116"
+    },
+    {
+      "code": "4-8",
+      "title": "Divide Mixed Numbers",
+      "page": "121"
+    }
+  ],
+  "dataFile": "data/questions/g6-glencoe/ch04-multiply-divide-fractions.json",
+  "questions": [
+    {
+      "id": "g6-ch04-q01",
+      "prompt": "[G6 4-2] Multiply Fractions by Whole Numbers \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-2 (Multiply Fractions by Whole Numbers) on p. 91.",
+      "solutionSteps": [
+        "Apply the core rule from 4-2 Multiply Fractions by Whole Numbers to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch04-q02",
+      "prompt": "[G6 4-3] Multiply Fractions \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-3 (Multiply Fractions) on p. 96.",
+      "solutionSteps": [
+        "Apply the core rule from 4-3 Multiply Fractions to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch04-q03",
+      "prompt": "[G6 4-4] Multiply Mixed Numbers \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-4 (Multiply Mixed Numbers) on p. 101.",
+      "solutionSteps": [
+        "Apply the core rule from 4-4 Multiply Mixed Numbers to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch04-q04",
+      "prompt": "[G6 4-5] Convert Customary Units \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-5 (Convert Customary Units) on p. 106.",
+      "solutionSteps": [
+        "Apply the core rule from 4-5 Convert Customary Units to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch04-q05",
+      "prompt": "[G6 4-6] Divide Whole Numbers by Fractions \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-6 (Divide Whole Numbers by Fractions) on p. 111.",
+      "solutionSteps": [
+        "Apply the core rule from 4-6 Divide Whole Numbers by Fractions to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch04-q06",
+      "prompt": "[G6 4-7] Divide Fractions \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-7 (Divide Fractions) on p. 116.",
+      "solutionSteps": [
+        "Apply the core rule from 4-7 Divide Fractions to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch04-q07",
+      "prompt": "[G6 4-8] Divide Mixed Numbers \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-8 (Divide Mixed Numbers) on p. 121.",
+      "solutionSteps": [
+        "Apply the core rule from 4-8 Divide Mixed Numbers to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch04-q08",
+      "prompt": "[G6 4-2] Multiply Fractions by Whole Numbers \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-2 (Multiply Fractions by Whole Numbers) on p. 91.",
+      "solutionSteps": [
+        "Apply the core rule from 4-2 Multiply Fractions by Whole Numbers to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch04-q09",
+      "prompt": "[G6 4-3] Multiply Fractions \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-3 (Multiply Fractions) on p. 96.",
+      "solutionSteps": [
+        "Apply the core rule from 4-3 Multiply Fractions to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch04-q10",
+      "prompt": "[G6 4-4] Multiply Mixed Numbers \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-4 (Multiply Mixed Numbers) on p. 101.",
+      "solutionSteps": [
+        "Apply the core rule from 4-4 Multiply Mixed Numbers to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch04-q11",
+      "prompt": "[G6 4-5] Convert Customary Units \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-5 (Convert Customary Units) on p. 106.",
+      "solutionSteps": [
+        "Apply the core rule from 4-5 Convert Customary Units to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch04-q12",
+      "prompt": "[G6 4-6] Divide Whole Numbers by Fractions \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 4-6 (Divide Whole Numbers by Fractions) on p. 111.",
+      "solutionSteps": [
+        "Apply the core rule from 4-6 Divide Whole Numbers by Fractions to get 12."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "chapterId": "g7-ch05-expressions",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 5: Expressions",
+  "lessons": [
+    {
+      "code": "5-1",
+      "title": "Algebraic Expressions",
+      "page": "131"
+    },
+    {
+      "code": "5-3",
+      "title": "Properties of Operations",
+      "page": "136"
+    },
+    {
+      "code": "5-4",
+      "title": "The Distributive Property",
+      "page": "141"
+    },
+    {
+      "code": "5-5",
+      "title": "Simplify Algebraic Expressions",
+      "page": "146"
+    },
+    {
+      "code": "5-6",
+      "title": "Add Linear Expressions",
+      "page": "151"
+    },
+    {
+      "code": "5-7",
+      "title": "Subtract Linear Expressions",
+      "page": "156"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch05-expressions.json",
+  "questions": [
+    {
+      "id": "g7-ch05-q01",
+      "prompt": "[G7 5-1] Algebraic Expressions \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 5-1 (Algebraic Expressions) on p. 131.",
+      "solutionSteps": [
+        "Apply the core rule from 5-1 Algebraic Expressions to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch05-q02",
+      "prompt": "[G7 5-3] Properties of Operations \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 5-3 (Properties of Operations) on p. 136.",
+      "solutionSteps": [
+        "Apply the core rule from 5-3 Properties of Operations to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch05-q03",
+      "prompt": "[G7 5-4] The Distributive Property \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 5-4 (The Distributive Property) on p. 141.",
+      "solutionSteps": [
+        "Apply the core rule from 5-4 The Distributive Property to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch05-q04",
+      "prompt": "[G7 5-5] Simplify Algebraic Expressions \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 5-5 (Simplify Algebraic Expressions) on p. 146.",
+      "solutionSteps": [
+        "Apply the core rule from 5-5 Simplify Algebraic Expressions to get 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch05-q05",
+      "prompt": "[G7 5-6] Add Linear Expressions \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 5-6 (Add Linear Expressions) on p. 151.",
+      "solutionSteps": [
+        "Apply the core rule from 5-6 Add Linear Expressions to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch05-q06",
+      "prompt": "[G7 5-7] Subtract Linear Expressions \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 5-7 (Subtract Linear Expressions) on p. 156.",
+      "solutionSteps": [
+        "Apply the core rule from 5-7 Subtract Linear Expressions to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch05-q07",
+      "prompt": "[G7 5-1] Algebraic Expressions \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 5-1 (Algebraic Expressions) on p. 131.",
+      "solutionSteps": [
+        "Apply the core rule from 5-1 Algebraic Expressions to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch05-q08",
+      "prompt": "[G7 5-3] Properties of Operations \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 5-3 (Properties of Operations) on p. 136.",
+      "solutionSteps": [
+        "Apply the core rule from 5-3 Properties of Operations to get 15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch05-q09",
+      "prompt": "[G7 5-4] The Distributive Property \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 5-4 (The Distributive Property) on p. 141.",
+      "solutionSteps": [
+        "Apply the core rule from 5-4 The Distributive Property to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch05-q10",
+      "prompt": "[G7 5-5] Simplify Algebraic Expressions \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 5-5 (Simplify Algebraic Expressions) on p. 146.",
+      "solutionSteps": [
+        "Apply the core rule from 5-5 Simplify Algebraic Expressions to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch05-q11",
+      "prompt": "[G7 5-6] Add Linear Expressions \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 5-6 (Add Linear Expressions) on p. 151.",
+      "solutionSteps": [
+        "Apply the core rule from 5-6 Add Linear Expressions to get 15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch05-q12",
+      "prompt": "[G7 5-7] Subtract Linear Expressions \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 5-7 (Subtract Linear Expressions) on p. 156.",
+      "solutionSteps": [
+        "Apply the core rule from 5-7 Subtract Linear Expressions to get 15."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

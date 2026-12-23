@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Chutes &amp; Ladders — Classroom Math Edition</title>
+<link rel="stylesheet" href="../assets/css/theme.css">
+</head>
+<body>
+  <div style="max-width:720px;margin:0 auto;background:#fff;padding:24px;border-radius:16px;box-shadow:0 4px 16px rgba(15,23,42,.08);">
+    <a href="../index.html">← Back to Portal</a>
+    <h1 style="color:#0369a1;margin:10px 0 4px;">Chutes &amp; Ladders — Classroom Math Edition</h1>
+    <p id="meta" style="color:#475569;">Loading chapter...</p>
+    <p style="font-size:14px;color:#334155;">This game launcher is connected to <code>assets/js/game-adapter.js</code> and <code>data/embedded-data.js</code>. Replace with your full <code>chutes-and-ladders.html</code> board file if desired.</p>
+  </div>
+  <script src="../data/embedded-data.js"></script>
+  <script src="../assets/js/game-adapter.js"></script>
+  <script>
+    (async () => {
+      if (window.GameAdapter) {
+        const info = await window.GameAdapter.loadFromUrl();
+        document.getElementById('meta').textContent = `${info.grade} · ${info.course} · ${info.chapter} (${info.count} questions)`;
+      }
+    })();
+  </script>
+</body>
+</html>

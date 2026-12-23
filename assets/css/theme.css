@@ -1,0 +1,4 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #eef6ff; color: #0f172a; padding: 18px; }
+a { color: #0284c7; text-decoration: none; }
+a:hover { text-decoration: underline; }

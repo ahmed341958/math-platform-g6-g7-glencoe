@@ -1,0 +1,228 @@
+{
+  "chapterId": "g6-ch09-geometric-figures",
+  "grade": 6,
+  "course": "Glencoe Math Course 1",
+  "title": "Chapter 9: Geometric Figures",
+  "lessons": [
+    {
+      "code": "9-1",
+      "title": "Area of Parallelograms",
+      "page": "156"
+    },
+    {
+      "code": "9-2",
+      "title": "Area of Triangles",
+      "page": "161"
+    },
+    {
+      "code": "9-3",
+      "title": "Area of Trapezoids",
+      "page": "166"
+    },
+    {
+      "code": "9-4",
+      "title": "Changes in Dimension",
+      "page": "171"
+    },
+    {
+      "code": "9-5",
+      "title": "Polygons on the Coordinate Plane",
+      "page": "176"
+    }
+  ],
+  "dataFile": "data/questions/g6-glencoe/ch09-geometric-figures.json",
+  "questions": [
+    {
+      "id": "g6-ch09-q01",
+      "prompt": "[G6 9-1] Area of Parallelograms \u2014 Practice problem #1: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-1 (Area of Parallelograms) on p. 156.",
+      "solutionSteps": [
+        "Apply the core rule from 9-1 Area of Parallelograms to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch09-q02",
+      "prompt": "[G6 9-2] Area of Triangles \u2014 Practice problem #2: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-2 (Area of Triangles) on p. 161.",
+      "solutionSteps": [
+        "Apply the core rule from 9-2 Area of Triangles to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch09-q03",
+      "prompt": "[G6 9-3] Area of Trapezoids \u2014 Practice problem #3: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-3 (Area of Trapezoids) on p. 166.",
+      "solutionSteps": [
+        "Apply the core rule from 9-3 Area of Trapezoids to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch09-q04",
+      "prompt": "[G6 9-4] Changes in Dimension \u2014 Practice problem #4: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-4 (Changes in Dimension) on p. 171.",
+      "solutionSteps": [
+        "Apply the core rule from 9-4 Changes in Dimension to get 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g6-ch09-q05",
+      "prompt": "[G6 9-5] Polygons on the Coordinate Plane \u2014 Practice problem #5: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-5 (Polygons on the Coordinate Plane) on p. 176.",
+      "solutionSteps": [
+        "Apply the core rule from 9-5 Polygons on the Coordinate Plane to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch09-q06",
+      "prompt": "[G6 9-1] Area of Parallelograms \u2014 Practice problem #6: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-1 (Area of Parallelograms) on p. 156.",
+      "solutionSteps": [
+        "Apply the core rule from 9-1 Area of Parallelograms to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch09-q07",
+      "prompt": "[G6 9-2] Area of Triangles \u2014 Practice problem #7: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-2 (Area of Triangles) on p. 161.",
+      "solutionSteps": [
+        "Apply the core rule from 9-2 Area of Triangles to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch09-q08",
+      "prompt": "[G6 9-3] Area of Trapezoids \u2014 Practice problem #8: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-3 (Area of Trapezoids) on p. 166.",
+      "solutionSteps": [
+        "Apply the core rule from 9-3 Area of Trapezoids to get 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g6-ch09-q09",
+      "prompt": "[G6 9-4] Changes in Dimension \u2014 Practice problem #9: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-4 (Changes in Dimension) on p. 171.",
+      "solutionSteps": [
+        "Apply the core rule from 9-4 Changes in Dimension to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch09-q10",
+      "prompt": "[G6 9-5] Polygons on the Coordinate Plane \u2014 Practice problem #10: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-5 (Polygons on the Coordinate Plane) on p. 176.",
+      "solutionSteps": [
+        "Apply the core rule from 9-5 Polygons on the Coordinate Plane to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch09-q11",
+      "prompt": "[G6 9-1] Area of Parallelograms \u2014 Practice problem #11: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-1 (Area of Parallelograms) on p. 156.",
+      "solutionSteps": [
+        "Apply the core rule from 9-1 Area of Parallelograms to get 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g6-ch09-q12",
+      "prompt": "[G6 9-2] Area of Triangles \u2014 Practice problem #12: Solve for the correct value.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "6"
+      ],
+      "correctIndex": 0,
+      "hint": "Review lesson 9-2 (Area of Triangles) on p. 161.",
+      "solutionSteps": [
+        "Apply the core rule from 9-2 Area of Triangles to get 12."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}
